@@ -7,33 +7,33 @@ const faqs = [
   {
     question: 'Preciso saber alguma coisa de informática para começar?',
     answer:
-      'Não. A Informática Essencial é pensada para iniciantes de todas as idades, do primeiro contato com o computador até o uso no dia a dia e no trabalho.',
+      'Não. O aluno começa com uma Base Comum de informática. Se você já tiver experiência, podemos orientar a entrada direta na especialização mais adequada.',
   },
   {
     question: 'Quanto tempo dura o curso completo?',
     answer:
-      'A base comum dura cerca de 3 meses. Depois, a escolha da trilha leva de 3 a 6 meses, com aprofundamento opcional em projetos. O ritmo depende da trilha e do plano escolhido.',
+      'A Base Comum tem 16 aulas e dura em torno de 1 a 3 meses. Depois, cada especialização tem seu próprio ritmo e duração estimada, apresentada nas ementas. O plano de aulas é personalizado para o aluno.',
   },
   {
     question:
-      'Posso escolher a trilha (Gamer ou Negócios) depois de já ter começado?',
+      'Posso escolher a especialização depois de já ter começado?',
     answer:
-      'Sim. Todo aluno começa pela base comum. A partir de um certo ponto, você escolhe continuar em Informática Essencial avançado ou migrar para Tecnologia Gamer ou Informática para Negócios. Uma avaliação de performance pode adiantar ou reavaliar esse momento.',
+      'Sim. Após a Base Comum, é possível continuar em Informática Essencial ou escolher Tecnologia Gamer, Informática para Negócios ou Programação. Também podemos montar aulas avulsas ou uma combinação de conteúdos.',
   },
   {
     question: 'Como funciona a reposição de aulas?',
     answer:
-      'Há limite de faltas com reposição controlada. Planos premium oferecem reposições ampliadas. Para detalhes do seu caso, fale conosco no WhatsApp.',
+      'O aluno tem direito a uma reposição de aula por mês. Para uma necessidade maior de flexibilidade, oferecemos um pacote especial de reposições.',
   },
   {
     question: 'Eu recebo certificado?',
     answer:
-      'Sim. Cada fase concluída gera um certificado próprio, sujeito a presença e desempenho mínimos, assim você mostra evolução real a cada etapa.',
+      'Sim. O aluno recebe um certificado para cada módulo concluído, de acordo com os conteúdos que fizer durante a sua trilha.',
   },
   {
-    question: 'Vocês atendem crianças e adolescentes?',
+    question: 'Como recebo o material complementar?',
     answer:
-      'Sim. A Informática Essencial atende todas as idades, e a trilha Tecnologia Gamer é especialmente pensada para jovens interessados em programação, jogos e tecnologia.',
+      'O Pin da Tecnologia é um chaveiro com QR Code que dá acesso a uma página particular com exemplos, exercícios, apostilas e uma área para dúvidas. O conteúdo é personalizado conforme o ritmo e as aulas do aluno.',
   },
   {
     question: 'Quanto custa o curso?',

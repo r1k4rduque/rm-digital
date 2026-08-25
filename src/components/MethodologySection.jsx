@@ -1,32 +1,32 @@
 import { motion } from 'framer-motion'
-import { BookOpen, ClipboardList, HelpCircle, MonitorPlay } from 'lucide-react'
+import { BookOpen, ClipboardList, MonitorPlay, UserRoundCheck } from 'lucide-react'
 import SectionWrapper from './SectionWrapper'
 import { fadeUp, staggerContainer } from './motion'
 
 const items = [
   {
-    title: 'Teoria + prática guiada',
+    title: 'Professor presente, teoria e prática',
     description:
-      'Explicação na lousa e prática imediata nos computadores, passo a passo.',
+      'As teorias são explicadas diretamente pelo professor e aplicadas no computador, passo a passo.',
     icon: MonitorPlay,
   },
   {
-    title: 'Apostila de apoio',
+    title: 'Aulas no seu ritmo',
     description:
-      'Material que complementar personalizado para cada aula de cada aluno',
-    icon: BookOpen,
+      'O conteúdo e os exemplos acompanham o conhecimento, as necessidades e a evolução de cada aluno.',
+    icon: UserRoundCheck,
   },
   {
-    title: 'Projetos práticos',
+    title: 'Exercícios e exemplos',
     description:
-      'Atividades e projetos ao longo do curso para consolidar o que foi aprendido.',
+      'Cada assunto é reforçado com atividades práticas para transformar explicação em autonomia.',
     icon: ClipboardList,
   },
   {
-    title: 'Plantões semanais',
+    title: 'Material complementar',
     description:
-      'Horários de dúvidas para reforço e acompanhamento contínuo do aluno.',
-    icon: HelpCircle,
+      'Exemplos, exercícios e apostilas ficam organizados para apoiar o estudo entre as aulas.',
+    icon: BookOpen,
   },
 ]
 
@@ -42,11 +42,11 @@ export default function MethodologySection() {
           Metodologia
         </p>
         <h2 className="font-heading text-2xl font-bold text-ice-white sm:text-3xl">
-          Aprender fazendo, com suporte de verdade
+          Aprender com acompanhamento de verdade
         </h2>
         <p className="mt-3 text-ice-white/75">
-          Uma rotina clara entre aula, prática e reforço, pensada para quem está
-          começando e para quem quer ir além.
+          Aulas presenciais e personalizadas, feitas para quem está começando e
+          para quem quer avançar com objetivos específicos.
         </p>
       </motion.div>
 

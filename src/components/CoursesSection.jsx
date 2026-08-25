@@ -16,15 +16,16 @@ export default function CoursesSection() {
           Cursos
         </p>
         <h2 className="font-heading text-2xl font-bold text-ice-white sm:text-3xl">
-          Três trilhas de aprendizado. Escolha o caminho ideal para você!
+          Da base de informática à especialização que combina com você
         </h2>
         <p className="mt-3 text-ice-white/75">
-          Confira nossas sugestões de trilhas de aulas. E se precisar, criamos uma grade personalizada para você!
+          Conheça as opções para continuar após a Base Comum. Em cada uma,
+          você encontra os módulos que serão apresentados nas aulas.
         </p>
       </motion.div>
 
       <motion.div
-        className="grid gap-6 md:grid-cols-2 lg:grid-cols-3"
+        className="grid gap-6 md:grid-cols-2 xl:grid-cols-4"
         variants={staggerContainer}
       >
         {siteConfig.courses.map((course) => (

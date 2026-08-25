@@ -16,10 +16,17 @@ export default function About() {
         </h2>
         <div className="mt-6 space-y-4 text-base leading-relaxed text-ice-white/75">
           <p>
-            A {siteConfig.schoolName} oferece aulas particulares de informática, adaptadas ao ritmo, conhecimento e objetivos de cada aluno. Para quem está começando, oferecemos uma base completa de informática e, a partir dela, três trilhas de especialização: Tecnologia Gamer, Informática para Negócios e outras áreas da tecnologia.
+            A {siteConfig.schoolName} desenvolve alunos desde os primeiros passos
+            na informática até áreas atuais da tecnologia. As aulas são
+            personalizadas ao ritmo, à necessidade e aos objetivos de cada aluno,
+            com professor presente, explicação direta e prática no computador.
           </p>
           <p>
-            Cada trilha foi pensada para desenvolver conhecimentos específicos e preparar o aluno para diferentes possibilidades dentro da tecnologia. E, caso nenhuma delas atenda completamente às suas necessidades, também oferecemos a opção de criar uma trilha personalizada, combinando conteúdos de diferentes áreas para montar o caminho ideal para você.
+            O caminho mais comum começa pela Base Comum e depois permite
+            continuar em Informática Essencial ou seguir para Tecnologia Gamer,
+            Informática para Negócios ou Programação.
+            Também oferecemos aulas avulsas e pacotes personalizados, inclusive
+            combinando especializações ou fazendo uma trilha após a outra.
           </p>
         </div>
       </div>

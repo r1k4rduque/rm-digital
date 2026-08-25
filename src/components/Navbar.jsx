@@ -64,12 +64,12 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-primary hidden px-4 py-2 text-sm font-medium sm:inline-flex"
+            className="btn-primary hidden whitespace-nowrap px-4 py-2 text-sm font-medium sm:inline-flex"
           >
             Falar no WhatsApp
           </a>

@@ -7,25 +7,25 @@ const stages = [
   {
     number: '01',
     title: 'Base comum',
-    duration: '≈ 3 meses',
+    duration: '16 aulas · cerca de 1 a 3 meses',
     description:
-      'Todo aluno começa com uma base sólida de informática, desenvolvendo os conhecimentos necessários para seguir sua jornada.',
+      'Windows, internet, Word e Excel introdutórios para criar segurança no uso do computador. Quem já tem experiência pode pular esta etapa.',
     icon: Layers,
   },
   {
     number: '02',
-    title: 'Escolha da trilha',
-    duration: '3 a 6 meses',
+    title: 'Escolha do caminho',
+    duration: 'A partir da aula 17',
     description:
-      'Continue em Informática Essencial ou migre para Tecnologia Gamer ou Informática para Negócios.',
+      'Continue em Informática Essencial ou escolha uma das três especializações: Tecnologia Gamer, Informática para Negócios ou Programação.',
     icon: Route,
   },
   {
     number: '03',
-    title: 'Aprofundamento',
-    duration: 'Opcional',
+    title: 'Trilha personalizada',
+    duration: 'No seu ritmo',
     description:
-      'Projetos práticos e consolidação na área escolhida, com evolução real e certificada.',
+      'Monte um pacote de aulas avulsas, combine conteúdos ou siga para uma nova especialização após concluir a anterior.',
     icon: Flag,
   },
 ]
@@ -42,11 +42,11 @@ export default function JourneyTimeline() {
           Jornada
         </p>
         <h2 className="font-heading text-2xl font-bold text-ice-white sm:text-3xl">
-          Do primeiro clique ao projeto final
+          Jornada à Tecnologia: comece, evolua e se especialize
         </h2>
         <p className="mt-3 text-ice-white/75">
-          Uma jornada em fases claras, com base sólida e especialização no
-          momento certo.
+          O aluno avança com uma base bem construída e opções claras para seguir
+          conforme seus interesses e objetivos.
         </p>
       </motion.div>
 

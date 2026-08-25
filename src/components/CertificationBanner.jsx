@@ -18,12 +18,12 @@ export default function CertificationBanner() {
           </span>
           <div>
             <h2 className="font-heading text-2xl font-bold text-ice-white">
-              Certificação por fase
+              Certificado a cada módulo concluído
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ice-white/75 md:text-base">
-              Ao concluir cada fase com presença e desempenho mínimos, você
-              recebe um certificado próprio. Progressão visível, nível a nível,
-              dentro da escola.
+              Independentemente da especialização escolhida, o aluno recebe um
+              certificado para cada módulo que concluir. Assim, sua evolução fica
+              registrada ao longo de toda a jornada.
             </p>
           </div>
         </div>

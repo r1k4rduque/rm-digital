@@ -1,13 +1,14 @@
 import { motion } from 'framer-motion'
-import { BarChart3, Gamepad2, Monitor } from 'lucide-react'
+import { BarChart3, Code2, Gamepad2, Layers } from 'lucide-react'
 import { getWhatsAppUrl, siteConfig } from '../config/siteConfig'
 import { fadeUp, scaleIn, staggerContainer } from './motion'
 import useMotionSafeMode from './useMotionSafeMode'
 
 const pillars = [
-  { label: 'Essencial', icon: Monitor, href: '#curso-essencial' },
-  { label: 'Gamer', icon: Gamepad2, href: '#curso-gamer' },
-  { label: 'Negócios', icon: BarChart3, href: '#curso-negocios' },
+  { label: 'Base Comum', icon: Layers, href: '#jornada' },
+  { label: 'Gamer', icon: Gamepad2, href: '#ementa-gamer' },
+  { label: 'Negócios', icon: BarChart3, href: '#ementa-negocios' },
+  { label: 'Programação', icon: Code2, href: '#ementa-programacao' },
 ]
 
 export default function Hero() {
@@ -41,14 +42,15 @@ export default function Hero() {
             variants={fadeUp}
             className="font-heading text-3xl font-bold leading-tight text-ice-white sm:text-4xl lg:text-5xl"
           >
-            Uma escola de tecnologia. Três caminhos para o seu futuro.
+            Comece na informática. Avance para o seu futuro em tecnologia.
           </motion.h1>
           <motion.p
             variants={fadeUp}
             className="mt-5 max-w-xl text-base leading-relaxed text-ice-white/75 sm:text-lg"
           >
-            Do primeiro contato com o computador até programação, jogos e Excel
-            avançado, aprendizado progressivo, prático e por fases, no seu ritmo.
+            Da primeira aula no computador às especializações em jogos,
+            programação, dados e negócios: uma jornada prática, presencial e
+            personalizada ao seu ritmo.
           </motion.p>
           <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
             <a

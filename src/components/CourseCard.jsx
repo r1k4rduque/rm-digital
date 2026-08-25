@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion'
-import { BarChart3, Gamepad2, Monitor } from 'lucide-react'
+import { BarChart3, Code2, Gamepad2, Monitor } from 'lucide-react'
 import TechBadge from './TechBadge'
-import { getWhatsAppUrl } from '../config/siteConfig'
 import { fadeUp } from './motion'
 
 const icons = {
   Monitor,
   Gamepad2,
   BarChart3,
+  Code2,
 }
 
 export default function CourseCard({ course }) {
@@ -51,12 +51,10 @@ export default function CourseCard({ course }) {
       </ul>
 
       <a
-        href={getWhatsAppUrl(course.whatsappMessage)}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={`#ementa-${course.id}`}
         className="btn-primary mt-6 px-4 py-2.5 text-sm"
       >
-        Quero saber mais
+        Ver ementa completa
       </a>
     </motion.article>
   )

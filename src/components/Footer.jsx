@@ -42,7 +42,8 @@ export default function Footer() {
             </span>
           </div>
           <p className="mt-3 text-sm text-ice-white/70">
-            Tecnologia prática e acessível, da base ao avançado, no seu ritmo.
+            Da informática às especializações em tecnologia, no ritmo de cada
+            aluno.
           </p>
         </div>
 
