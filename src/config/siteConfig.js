@@ -6,11 +6,11 @@ import pythonLogo from '../assets/python.png'
 import powerbiLogo from '../assets/powerbi.png'
 
 export const siteConfig = {
-  schoolName: 'Escola de Tecnologia Digital',
-  tagline: 'Informática, Programação e Excel Avançado',
+  schoolName: 'RM Digital',
+  tagline: 'Informática, Programação e Excel Avançado',  contactEmail: 'rmdigital.escola@outlook.com',
   whatsappNumber: '55XXXXXXXXXXX',
   whatsappDefaultMessage:
-    'Olá! Quero saber mais sobre os cursos da Escola de Tecnologia Digital.',
+    'Olá! Quero saber mais sobre os cursos da RM Digital.',
   social: {
     instagram: '#',
     whatsapp: null,
