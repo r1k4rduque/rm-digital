@@ -43,8 +43,7 @@ export default function Footer() {
           </div>
           <p className="mt-3 text-sm text-ice-white/70">
             Da informática às especializações em tecnologia, no ritmo de cada
-            aluno.
-          </p>
+            aluno.          </p>          <a href={`mailto:${siteConfig.contactEmail}`} className="mt-2 inline-block text-sm text-ice-white/70 transition-colors hover:text-cyber-cyan">            {siteConfig.contactEmail}          </a>
         </div>
 
         <nav aria-label="Rodapé">
