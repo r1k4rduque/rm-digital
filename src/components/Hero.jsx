@@ -78,7 +78,7 @@ export default function Hero() {
           <div className="hero-image-frame">
             <img
               src={siteConfig.assets.centralImage}
-              alt="Ilustração digital da Escola de Tecnologia"
+              alt="Ilustração digital da RM Digital"
               className="hero-central-image"
               width="1081"
               height="1081"
