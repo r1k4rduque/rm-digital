@@ -8,7 +8,7 @@ import powerbiLogo from '../assets/powerbi.png'
 export const siteConfig = {
   schoolName: 'RM Digital',
   tagline: 'Informática, Programação e Excel Avançado',  contactEmail: 'rmdigital.escola@outlook.com',
-  whatsappNumber: '55XXXXXXXXXXX',
+  whatsappNumber: '5519993180737',
   whatsappDefaultMessage:
     'Olá! Quero saber mais sobre os cursos da RM Digital.',
   social: {
