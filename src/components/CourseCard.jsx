@@ -1,60 +1,36 @@
 import { motion } from 'framer-motion'
-import { BarChart3, Code2, Gamepad2, Monitor } from 'lucide-react'
-import TechBadge from './TechBadge'
+import { Cpu, Monitor } from 'lucide-react'
 import { fadeUp } from './motion'
+import { getWhatsAppUrl } from '../config/siteConfig'
 
-const icons = {
-  Monitor,
-  Gamepad2,
-  BarChart3,
-  Code2,
-}
+const icons = { Monitor, Cpu }
 
 export default function CourseCard({ course }) {
   const Icon = icons[course.icon] || Monitor
-
   return (
     <motion.article
-      id={`curso-${course.id}`}
+      id={course.id}
       variants={fadeUp}
-      className="group scroll-mt-28 flex h-full flex-col rounded-2xl border border-electric-blue/25 bg-dark-blue p-6 transition-all duration-300 hover:-translate-y-2 hover:border-cyber-cyan/60 hover:shadow-[0_0_36px_rgba(0,207,255,0.28)]"
+      className="group flex h-full scroll-mt-28 flex-col items-center rounded-2xl border border-electric-blue/25 bg-dark-blue p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:border-cyber-cyan/60 hover:shadow-glow"
     >
-      <div className="mb-5 flex items-start justify-between gap-3">
-        <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-cyber-cyan/30 bg-deep-navy text-cyber-cyan transition-all duration-300 group-hover:scale-110 group-hover:border-cyber-cyan/70 group-hover:shadow-[0_0_18px_rgba(0,207,255,0.35)]">
-          <Icon className="h-6 w-6" aria-hidden="true" />
-        </span>
-        <TechBadge src={course.techLogo} alt={course.techLogoAlt} />
-      </div>
-
-      <span className="mb-3 inline-flex w-fit rounded-md border border-cyber-cyan/25 bg-deep-navy/60 px-2.5 py-1 font-mono text-xs text-cyber-cyan">
+      <span className="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-2xl border border-cyber-cyan/30 bg-deep-navy text-cyber-cyan transition-all duration-300 group-hover:scale-110">
+        <Icon className="h-8 w-8" aria-hidden="true" />
+      </span>
+      <span className="mb-4 inline-flex rounded-md border border-cyber-cyan/25 bg-deep-navy/60 px-3 py-1.5 font-mono text-xs text-cyber-cyan">
         {course.audience}
       </span>
-
-      <h3 className="font-heading text-xl font-bold text-ice-white">
-        {course.name}
-      </h3>
-      <p className="mt-2 text-sm italic text-ice-white/70">{course.tagline}</p>
-
-      <ul className="mt-5 flex-1 space-y-2">
+      <h3 className="font-heading text-3xl font-bold text-ice-white">{course.name}</h3>
+      <p className="mt-3 text-base italic text-ice-white/70">{course.tagline}</p>
+      <p className="mt-5 text-base leading-relaxed text-ice-white/85">{course.description}</p>
+      <ul className="mt-6 flex flex-wrap justify-center gap-2">
         {course.topics.map((topic) => (
-          <li
-            key={topic}
-            className="flex items-start gap-2 text-sm text-ice-white/80"
-          >
-            <span
-              className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyber-cyan"
-              aria-hidden="true"
-            />
+          <li key={topic} className="rounded-full border border-cyber-cyan/25 bg-deep-navy/60 px-3 py-1.5 text-sm text-ice-white/85">
             {topic}
           </li>
         ))}
       </ul>
-
-      <a
-        href={`#ementa-${course.id}`}
-        className="btn-primary mt-6 px-4 py-2.5 text-sm"
-      >
-        Ver ementa completa
+      <a href={getWhatsAppUrl(course.whatsappMessage)} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 px-6 py-3.5 text-base">
+        Saiba mais no WhatsApp
       </a>
     </motion.article>
   )
