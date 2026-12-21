@@ -3,7 +3,6 @@ import Hero from './components/Hero'
 import About from './components/About'
 import CoursesSection from './components/CoursesSection'
 import SyllabusSection from './components/SyllabusSection'
-import JourneyTimeline from './components/JourneyTimeline'
 import MethodologySection from './components/MethodologySection'
 import DifferentiatorsSection from './components/DifferentiatorsSection'
 import CertificationBanner from './components/CertificationBanner'
@@ -19,7 +18,6 @@ function App() {
       <main>
         <Hero />
         <About />
-        <JourneyTimeline />
         <CoursesSection />
         <SyllabusSection />
         <MethodologySection />
