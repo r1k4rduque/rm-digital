@@ -1,20 +1,11 @@
 import { motion } from 'framer-motion'
-import { BarChart3, Code2, Gamepad2, Layers } from 'lucide-react'
 import { getWhatsAppUrl, siteConfig } from '../config/siteConfig'
 import { fadeUp, scaleIn, staggerContainer } from './motion'
 import useMotionSafeMode from './useMotionSafeMode'
 
-const pillars = [
-  { label: 'Base Comum', icon: Layers, href: '#jornada' },
-  { label: 'Gamer', icon: Gamepad2, href: '#ementa-gamer' },
-  { label: 'Negócios', icon: BarChart3, href: '#ementa-negocios' },
-  { label: 'Programação', icon: Code2, href: '#ementa-programacao' },
-]
-
 export default function Hero() {
   const motionSafeMode = useMotionSafeMode()
   const initial = motionSafeMode ? false : 'hidden'
-
   return (
     <section
       id="topo"
@@ -29,7 +20,6 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-gradient-to-r from-deep-navy via-deep-navy/90 to-deep-navy/70"
       />
-
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
         <motion.div variants={staggerContainer} initial={initial} animate="visible">
           <motion.p
@@ -42,15 +32,13 @@ export default function Hero() {
             variants={fadeUp}
             className="font-heading text-3xl font-bold leading-tight text-ice-white sm:text-4xl lg:text-5xl"
           >
-            Comece na informática. Avance para o seu futuro em tecnologia.
+            Aulas personalizadas para você aprender no seu ritmo.
           </motion.h1>
           <motion.p
             variants={fadeUp}
             className="mt-5 max-w-xl text-base leading-relaxed text-ice-white/75 sm:text-lg"
           >
-            Da primeira aula no computador às especializações em jogos,
-            programação, dados e negócios: uma jornada prática, presencial e
-            personalizada ao seu ritmo.
+            Na RM Digital, cada aluno tem aulas de informática feitas para a sua necessidade, do básico ao avançado. Você também pode aprender Arduino na prática, com montagem e programação passo a passo.
           </motion.p>
           <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
             <a
@@ -66,52 +54,29 @@ export default function Hero() {
             </a>
           </motion.div>
         </motion.div>
-
         <motion.div
           className="hero-visual relative mx-auto w-full max-w-md lg:max-w-none"
           variants={scaleIn}
           initial={initial}
           animate="visible"
         >
-          <span className="hero-orbit hero-orbit-one" aria-hidden="true" />
-          <span className="hero-orbit hero-orbit-two" aria-hidden="true" />
-          <div className="hero-image-frame">
-            <img
-              src={siteConfig.assets.centralImage}
-              alt="Ilustração digital da RM Digital"
-              className="hero-central-image"
-              width="1081"
-              height="1081"
-              loading="eager"
-              fetchPriority="high"
-            />
-            <div className="hero-image-caption" aria-hidden="true">
-              <span className="hero-caption-dot" />
-              Tecnologia em movimento
-            </div>
-          </div>
+          <img
+            src={siteConfig.assets.centralImage}
+            alt="Ilustração digital da RM Digital"
+            className="hero-central-image w-full opacity-80"
+            style={{
+              WebkitMaskImage:
+                'radial-gradient(ellipse 88% 88% at center, black 58%, transparent 100%)',
+              maskImage:
+                'radial-gradient(ellipse 88% 88% at center, black 58%, transparent 100%)',
+            }}
+            width="1081"
+            height="1081"
+            loading="eager"
+            fetchPriority="high"
+          />
         </motion.div>
       </div>
-
-      <motion.div
-        className="relative mx-auto mt-12 flex max-w-6xl flex-wrap items-center justify-center gap-3 px-4 sm:gap-4 sm:px-6 lg:px-8"
-        variants={staggerContainer}
-        initial={initial}
-        animate="visible"
-      >
-        {pillars.map(({ label, icon: Icon, href }) => (
-          <motion.a
-            key={label}
-            href={href}
-            variants={fadeUp}
-            className="pillar-chip"
-            aria-label={`Ir para a trilha ${label}`}
-          >
-            <Icon className="h-4 w-4 text-cyber-cyan" aria-hidden="true" />
-            <span>{label}</span>
-          </motion.a>
-        ))}
-      </motion.div>
     </section>
   )
 }
