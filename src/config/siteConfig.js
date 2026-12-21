@@ -113,11 +113,11 @@ export const siteConfig = {
   ],
   navLinks: [
     { label: 'Sobre', href: '#sobre' },
-    { label: 'Jornada', href: '#jornada' },
+
     { label: 'Cursos', href: '#cursos' },
-    { label: 'Ementas', href: '#ementas' },
+
     { label: 'Metodologia', href: '#metodologia' },
-    { label: 'Diferenciais', href: '#diferenciais' },
+
     { label: 'FAQ', href: '#faq' },
     { label: 'Contato', href: '#contato' },
   ],
