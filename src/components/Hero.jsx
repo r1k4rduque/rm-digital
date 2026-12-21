@@ -23,7 +23,7 @@ export default function Hero() {
         variants={scaleIn}
         initial={initial}
         animate="visible"
-        className="pointer-events-none absolute top-1/2 right-[-55%] w-[145vw] max-w-none opacity-[0.16] select-none sm:right-[-30%] sm:w-[95vw] lg:right-[-8%] lg:w-[min(900px,72vw)] lg:opacity-[0.22]"
+        className="pointer-events-none absolute top-1/2 right-[-60%] w-[150vw] max-w-none opacity-[0.10] select-none sm:right-[-35%] sm:w-[100vw] lg:right-[-14%] lg:w-[min(980px,76vw)] lg:opacity-[0.13]"
         style={{
           y: '-50%',
           WebkitMaskImage:
