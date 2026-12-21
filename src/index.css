@@ -320,3 +320,14 @@ body {
       0 0 26px rgba(0, 140, 255, 0.16);
   }
 }
+
+
+.hero-background {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+html {
+  scroll-padding-top: 6rem;
+}
