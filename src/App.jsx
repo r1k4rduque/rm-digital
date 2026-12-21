@@ -2,12 +2,6 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import CoursesSection from './components/CoursesSection'
-import SyllabusSection from './components/SyllabusSection'
-import JourneyTimeline from './components/JourneyTimeline'
-import MethodologySection from './components/MethodologySection'
-import DifferentiatorsSection from './components/DifferentiatorsSection'
-import CertificationBanner from './components/CertificationBanner'
-import FaqAccordion from './components/FaqAccordion'
 import FinalCta from './components/FinalCta'
 import Footer from './components/Footer'
 import WhatsAppFloatButton from './components/WhatsAppFloatButton'
@@ -19,13 +13,7 @@ function App() {
       <main>
         <Hero />
         <About />
-        <JourneyTimeline />
         <CoursesSection />
-        <SyllabusSection />
-        <MethodologySection />
-        <DifferentiatorsSection />
-        <CertificationBanner />
-        <FaqAccordion />
         <FinalCta />
       </main>
       <Footer />
