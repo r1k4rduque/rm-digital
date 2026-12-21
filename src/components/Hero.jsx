@@ -9,19 +9,44 @@ export default function Hero() {
   return (
     <section
       id="topo"
-      className="hero-section relative overflow-hidden bg-gradient-to-b from-deep-navy via-dark-blue to-deep-navy pt-28 pb-12 md:pt-32 md:pb-16"
+      className="hero-section relative overflow-hidden bg-gradient-to-b from-deep-navy via-dark-blue to-deep-navy pt-28 pb-16 md:pt-32 md:pb-20 lg:flex lg:min-h-[640px] lg:items-center"
     >
       <div
         aria-hidden="true"
         className="hero-background pointer-events-none absolute inset-0"
         style={{ backgroundImage: `url(${siteConfig.assets.heroArt})` }}
       />
+      <motion.img
+        src={siteConfig.assets.centralImage}
+        alt=""
+        aria-hidden="true"
+        variants={scaleIn}
+        initial={initial}
+        animate="visible"
+        className="pointer-events-none absolute top-1/2 right-[-55%] w-[145vw] max-w-none opacity-[0.16] select-none sm:right-[-30%] sm:w-[95vw] lg:right-[-8%] lg:w-[min(900px,72vw)] lg:opacity-[0.22]"
+        style={{
+          y: '-50%',
+          WebkitMaskImage:
+            'radial-gradient(ellipse 82% 82% at center, black 52%, transparent 100%)',
+          maskImage:
+            'radial-gradient(ellipse 82% 82% at center, black 52%, transparent 100%)',
+        }}
+        width="1081"
+        height="1081"
+        loading="eager"
+        fetchPriority="high"
+      />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-deep-navy via-deep-navy/90 to-deep-navy/70"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-deep-navy via-deep-navy/85 to-deep-navy/20"
       />
-      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
-        <motion.div variants={staggerContainer} initial={initial} animate="visible">
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+        <motion.div
+          variants={staggerContainer}
+          initial={initial}
+          animate="visible"
+          className="max-w-2xl"
+        >
           <motion.p
             variants={fadeUp}
             className="mb-3 font-heading text-sm font-semibold tracking-wide text-cyber-cyan"
@@ -53,28 +78,6 @@ export default function Hero() {
               Ver os cursos
             </a>
           </motion.div>
-        </motion.div>
-        <motion.div
-          className="hero-visual relative mx-auto w-full max-w-md lg:max-w-none"
-          variants={scaleIn}
-          initial={initial}
-          animate="visible"
-        >
-          <img
-            src={siteConfig.assets.centralImage}
-            alt="Ilustração digital da RM Digital"
-            className="hero-central-image w-full opacity-80"
-            style={{
-              WebkitMaskImage:
-                'radial-gradient(ellipse 88% 88% at center, black 58%, transparent 100%)',
-              maskImage:
-                'radial-gradient(ellipse 88% 88% at center, black 58%, transparent 100%)',
-            }}
-            width="1081"
-            height="1081"
-            loading="eager"
-            fetchPriority="high"
-          />
         </motion.div>
       </div>
     </section>
