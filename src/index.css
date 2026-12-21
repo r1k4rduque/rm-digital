@@ -60,6 +60,7 @@ body {
 .hero-visual {
   isolation: isolate;
   padding: 1.25rem;
+/* Estilo anterior da RM Digital restaurado */
 }
 
 .hero-visual::before,
