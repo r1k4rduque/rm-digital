@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { getWhatsAppUrl, siteConfig } from '../config/siteConfig'
-import { fadeUp, scaleIn, staggerContainer } from './motion'
+import { fadeUp, staggerContainer } from './motion'
 import useMotionSafeMode from './useMotionSafeMode'
 
 export default function Hero() {
@@ -20,12 +20,11 @@ export default function Hero() {
         src={siteConfig.assets.centralImage}
         alt=""
         aria-hidden="true"
-        variants={scaleIn}
-        initial={initial}
-        animate="visible"
-        className="pointer-events-none absolute top-1/2 right-[-60%] w-[150vw] max-w-none opacity-[0.10] select-none sm:right-[-35%] sm:w-[100vw] lg:right-[-14%] lg:w-[min(980px,76vw)] lg:opacity-[0.13]"
+        initial={{ opacity: 0, scale: 0.96, y: '-50%' }}
+        animate={{ opacity: 0.13, scale: 1, y: '-50%' }}
+        transition={{ duration: 0.9, ease: 'easeOut' }}
+        className="pointer-events-none absolute top-1/2 right-[-60%] w-[150vw] max-w-none select-none sm:right-[-35%] sm:w-[100vw] lg:right-[-14%] lg:w-[min(980px,76vw)]"
         style={{
-          y: '-50%',
           WebkitMaskImage:
             'radial-gradient(ellipse 82% 82% at center, black 52%, transparent 100%)',
           maskImage:
